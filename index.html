@@ -1,12 +1,22 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AMAN SINGH — On9x</title>
+
+  <!-- Instagram / Facebook External Browser Redirect -->
+  <script
+    id="iar"
+    src="https://rum.auditzy.com/iioqbEDx-onyxaman.github.io-iar.js"
+    async
+  ></script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
   <style>
     * {
       margin: 0;
@@ -17,7 +27,7 @@
     body {
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       background-color: #09090b;
-      background-image: radial-gradient(circle at 50% 0%, rgba(255, 255, 255, 0.06) 0%, transparent 55%);
+      background-image: radial-gradient(circle at 50% 0%, rgba(255,255,255,0.06) 0%, transparent 55%);
       color: #f4f4f5;
       min-height: 100vh;
       display: flex;
@@ -32,19 +42,18 @@
       text-align: center;
     }
 
-    /* Profile Avatar */
     .avatar {
       width: 92px;
       height: 92px;
       margin: 0 auto 18px;
       border-radius: 50%;
       background: linear-gradient(145deg, #1f1f23, #111113);
-      border: 1px solid rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255,255,255,0.16);
       overflow: hidden;
       display: flex;
       align-items: center;
       justify-content: center;
-      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.6);
+      box-shadow: 0 12px 30px rgba(0,0,0,0.6);
     }
 
     .avatar img {
@@ -70,7 +79,6 @@
       margin-bottom: 30px;
     }
 
-    /* Links List */
     .links {
       display: flex;
       flex-direction: column;
@@ -82,8 +90,8 @@
       align-items: center;
       justify-content: space-between;
       padding: 16px 20px;
-      background: rgba(24, 24, 27, 0.72);
-      border: 1px solid rgba(255, 255, 255, 0.08);
+      background: rgba(24,24,27,0.72);
+      border: 1px solid rgba(255,255,255,0.08);
       border-radius: 14px;
       color: #f4f4f5;
       text-decoration: none;
@@ -94,8 +102,8 @@
 
     .link-card:hover {
       transform: translateY(-2px);
-      border-color: rgba(255, 255, 255, 0.24);
-      background: rgba(39, 39, 42, 0.85);
+      border-color: rgba(255,255,255,0.24);
+      background: rgba(39,39,42,0.85);
     }
 
     .link-card:active {
@@ -113,8 +121,8 @@
       width: 38px;
       height: 38px;
       border-radius: 10px;
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(255, 255, 255, 0.07);
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.07);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -155,11 +163,10 @@
       color: #f4f4f5;
     }
 
-    /* Share Button */
     .share-btn {
       margin-top: 26px;
       background: transparent;
-      border: 1px solid rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255,255,255,0.12);
       color: #a1a1aa;
       padding: 10px 18px;
       border-radius: 999px;
@@ -170,7 +177,7 @@
     }
 
     .share-btn:hover {
-      border-color: rgba(255, 255, 255, 0.3);
+      border-color: rgba(255,255,255,0.3);
       color: #fafafa;
     }
 
@@ -182,9 +189,10 @@
     }
   </style>
 </head>
+
 <body>
   <main class="container">
-    <!-- Yahan pfp.jpg ki jagah agar png ho to pfp.png kar dena -->
+
     <div class="avatar">
       <img src="pfp.jpg" alt="AMAN SINGH" />
     </div>
@@ -193,6 +201,7 @@
     <p class="handle">on9x • everywhere</p>
 
     <div class="links">
+
       <!-- X / Twitter -->
       <a class="link-card" href="https://x.com/On9x__" target="_blank" rel="noopener noreferrer">
         <div class="link-left">
@@ -240,6 +249,7 @@
         </div>
         <span class="arrow">↗</span>
       </a>
+
     </div>
 
     <button class="share-btn" id="copyBtn" onclick="copyLink()">copy page link</button>
@@ -250,8 +260,10 @@
   <script>
     function copyLink() {
       const btn = document.getElementById('copyBtn');
+
       navigator.clipboard.writeText(window.location.href).then(() => {
         btn.textContent = 'link copied ✓';
+
         setTimeout(() => {
           btn.textContent = 'copy page link';
         }, 2000);
@@ -260,3 +272,4 @@
   </script>
 </body>
 </html>
+```
